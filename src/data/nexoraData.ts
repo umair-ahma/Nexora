@@ -109,7 +109,7 @@ export const CLEANING_SUPPLIES = {
 // Compliance pills — verifiable "icon + label" badges (Home hero, /services, /industries)
 // ----------------------------------------------------------------------------
 export const TRUST_BADGE_PILLS = [
-  { label: '$20M Insured', iconName: 'ShieldCheck' },
+  { label: 'Fully Insured', iconName: 'ShieldCheck' },
   { label: 'Police Checked', iconName: 'UserCheck' },
   { label: 'NDIS Self & Plan-Managed', iconName: 'HeartHandshake' },
   { label: 'WWCC Screened', iconName: 'Award' },
@@ -621,7 +621,7 @@ export const CLEANING_SERVICES: CleaningServiceItem[] = [
       'Safe removal of manufacturer stickers, protective films, silicone and paint flecks',
       'Window frames, sills, and aluminium sliding door track dust extraction',
       'Garage, porch, alfresco, and driveway sweep-down and pressure wash options',
-      'Full White Card PPE compliance and $20M Public Liability certificates supplied',
+      'Full White Card PPE compliance and Public Liability Insurance certificates supplied',
       'Guaranteed adherence to practical completion (PC) handover deadlines',
     ],
     iconName: 'HardHat',
@@ -1028,7 +1028,7 @@ export const INDUSTRIES_DATA: IndustryItem[] = [
       'We help Perth families and busy professionals enjoy spotless homes without losing their weekends. Whether it’s regular fortnightly upkeep, a seasonal deep clean, or an end-of-lease bond clean, our police-checked cleaners treat your home with care.',
     complianceHighlights: [
       'National Police-Checked & Uniformed Cleaners',
-      '$20M Public Liability Insurance Cover',
+      'Comprehensive Public Liability Insurance Cover',
       'Pet-Safe & Family-Friendly Products',
       'REIWA-Aligned Tenancy Checklists',
     ],
@@ -1378,7 +1378,7 @@ export const TRUST_CREDENTIALS = [
   {
     title: 'Fully Insured',
     description:
-      '$20M Public Liability Insurance cover protecting your home, commercial premise, or construction site.',
+      'Comprehensive Public Liability Insurance cover protecting your home, commercial premise, or construction site.',
     iconName: 'Shield',
   },
   {
@@ -1527,7 +1527,7 @@ export const HOME_FAQS: FaqItem[] = [
   {
     question: 'Are your cleaners insured and police-checked?',
     answer:
-      '100%. Nexora Cleaning Co holds comprehensive $20M Public Liability Insurance, and all staff carry verified National Police Clearances. Cleaners assigned to schools, childcare and NDIS participant homes also hold valid Working With Children Checks (WWCC), with certificates of currency and clearance records available on request.',
+      '100%. Nexora Cleaning Co holds comprehensive Public Liability Insurance, and all staff carry verified National Police Clearances. Cleaners assigned to schools, childcare and NDIS participant homes also hold valid Working With Children Checks (WWCC), with certificates of currency and clearance records available on request.',
   },
   {
     question: 'Can I add Oven Cleaning or Carpet Steam Cleaning to my Bond Clean?',

@@ -99,7 +99,7 @@ export default function Footer() {
             <div className="space-y-1.5 text-xs text-slate-300">
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-brandCyan shrink-0" />
-                <span>Perth-Based • $20M Public Liability Insurance</span>
+                <span>Perth-Based • Fully Insured</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-brandCyan shrink-0" />
