@@ -357,7 +357,7 @@ export default function Footer() {
                 <div className="space-y-0.5">
                   <div>
                     <span className="text-[11px] uppercase tracking-wider text-brandCyan block font-semibold">
-                      Enquiries &amp; Quotes:
+                      Enquiries, Quotes &amp; Support:
                     </span>
                     <a
                       href={`mailto:${BRAND_INFO.mainEmail}`}
@@ -379,7 +379,7 @@ export default function Footer() {
                   </div>
                   <div>
                     <span className="text-[11px] text-slate-400 flex flex-wrap items-center gap-1">
-                      <span>Support &amp; Accounts:</span>
+                      <span>Accounts &amp; Billing:</span>
                       <a
                         href={`mailto:${BRAND_INFO.accountsEmail}`}
                         className="min-h-[44px] inline-flex items-center py-2 text-slate-300 hover:text-brandCyan"

@@ -107,13 +107,13 @@ export default function ContactPage() {
                       </div>
                       <div className="min-w-0 flex-1">
                         <span className="text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider text-brandBlue block">
-                          General Enquiries &amp; Customer Quotes
+                          General Enquiries, Quotes &amp; Support
                         </span>
                         <span className="font-heading font-bold text-sm sm:text-base text-slate-900 block break-all">
                           {BRAND_INFO.mainEmail}
                         </span>
                         <span className="block text-xs text-slate-600 mt-0.5">
-                          Primary inbox for customer quotes, bookings &amp; cleaning supplies
+                          Primary inbox for quotes, bookings, customer support &amp; supplies
                         </span>
                       </div>
                     </div>
@@ -151,13 +151,13 @@ export default function ContactPage() {
                       </div>
                       <div className="min-w-0 flex-1">
                         <span className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-500 block">
-                          Customer Support, Accounts &amp; NDIS Billing
+                          Accounts, Billing &amp; Invoicing
                         </span>
                         <span className="font-heading font-bold text-sm sm:text-base text-slate-900 block break-all">
                           {BRAND_INFO.accountsEmail}
                         </span>
                         <span className="block text-xs text-slate-600 mt-0.5">
-                          Support, invoicing, NDIS Plan Managers &amp; strata accounts
+                          Invoices, billing queries, NDIS Plan Managers &amp; strata accounts
                         </span>
                       </div>
                     </div>

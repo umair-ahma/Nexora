@@ -675,7 +675,7 @@ export default function HomePage() {
                       {BRAND_INFO.mainEmail}
                     </span>
                     <span className="block text-[11px] text-slate-500">
-                      Partnerships: {BRAND_INFO.adminEmail} • Support: {BRAND_INFO.accountsEmail}
+                      Partnerships: {BRAND_INFO.adminEmail} • Accounts: {BRAND_INFO.accountsEmail}
                     </span>
                   </div>
                 </a>

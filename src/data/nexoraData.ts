@@ -75,9 +75,9 @@ export const BRAND_INFO = {
   domain: 'nexoracleaning.au',
   siteUrl: 'https://nexoracleaning.au',
   // Business mailboxes (nexoracleaning.au — Cloudflare Email Routing + SMTP)
-  mainEmail: 'info@nexoracleaning.au', // General enquiries & quotes
+  mainEmail: 'info@nexoracleaning.au', // General enquiries, quotes & customer support
   adminEmail: 'partner@nexoracleaning.au', // Partnerships, tenders & corporate contracts
-  accountsEmail: 'support@nexoracleaning.au', // Customer support, accounts & invoicing
+  accountsEmail: 'accounts@nexoracleaning.au', // Accounts, billing, invoicing & NDIS Plan Managers
   // Quote form delivery endpoint (FormSubmit relays submissions to info@nexoracleaning.au)
   formEndpoint: 'https://formsubmit.co/ajax/info@nexoracleaning.au',
   phoneDisplay: '0493 848 764',
@@ -585,7 +585,7 @@ export const CLEANING_SERVICES: CleaningServiceItem[] = [
       'Flexible routine cleaning of bedrooms, living zones, kitchens and bathrooms',
       'Consistent cleaner allocation so you always see a familiar, trusted face',
       'Assistance with bed linen changes, laundry folding, and dishwashing upon request',
-      'Direct itemised billing sent to participants or Plan Managers (support@nexoracleaning.au)',
+      'Direct itemised billing sent to participants or Plan Managers (accounts@nexoracleaning.au)',
       'Police-checked and WWCC-screened team members (clearance records available on request)',
       'Low-scent or hypoallergenic cleaning product options on request',
       'Straightforward communication with Support Coordinators and family members',
@@ -770,7 +770,7 @@ export const CLEANING_SERVICES: CleaningServiceItem[] = [
       'Bin rooms swept, tidied, and deodorised on scheduled collection days',
       'Walkway cobweb removal, light exterior sweeping, and glass balustrades',
       'Prompt maintenance hazard reporting (e.g. blown globes, water leaks) to strata managers',
-      'Consolidated monthly account invoicing via support@nexoracleaning.au',
+      'Consolidated monthly account invoicing via accounts@nexoracleaning.au',
     ],
     iconName: 'Layers',
   },
