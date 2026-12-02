@@ -78,8 +78,8 @@ export const BRAND_INFO = {
   mainEmail: 'info@nexoracleaning.au', // General enquiries, quotes & customer support
   adminEmail: 'partner@nexoracleaning.au', // Partnerships, tenders & corporate contracts
   accountsEmail: 'accounts@nexoracleaning.au', // Accounts, billing, invoicing & NDIS Plan Managers
-  // Quote form delivery endpoint (FormSubmit relays submissions to info@nexoracleaning.au)
-  formEndpoint: 'https://formsubmit.co/ajax/info@nexoracleaning.au',
+  // Quote & review delivery endpoint (Cloudflare Worker -> Resend API -> info@nexoracleaning.au)
+  formEndpoint: '/api/enquiry',
   phoneDisplay: '0493 848 764',
   phoneHref: 'tel:+61493848764',
   mobileDisplay: '0493 848 764',

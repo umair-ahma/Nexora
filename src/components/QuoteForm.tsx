@@ -143,12 +143,13 @@ export default function QuoteForm({
       // ignore storage error
     }
 
-    // 2. Relay to Nexora main inbox (info@nexoracleaning.au) with reply-to & department CC
+    // 2. Relay to Nexora main inbox (info@nexoracleaning.au) via Cloudflare Worker /api/enquiry
+    const controller = new AbortController();
+    const timeoutId = window.setTimeout(() => controller.abort(), 8000);
     try {
       const payload: Record<string, string> = {
         _subject: `New Nexora Quote Request — ${submissionData.service} (${submissionData.suburb})`,
-        _template: 'table',
-        _cc: `${BRAND_INFO.accountsEmail},${BRAND_INFO.adminEmail}`,
+        website_url: websiteUrl,
         Service: submissionData.service,
         Name: submissionData.name,
         Phone: submissionData.phone,
@@ -170,9 +171,12 @@ export default function QuoteForm({
           Accept: 'application/json',
         },
         body: JSON.stringify(payload),
+        signal: controller.signal,
       });
     } catch {
-      // Fallback gracefully if offline or blocked by adblocker
+      // Fallback gracefully if offline or request timed out
+    } finally {
+      window.clearTimeout(timeoutId);
     }
 
     setIsSubmitting(false);

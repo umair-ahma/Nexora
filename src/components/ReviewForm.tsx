@@ -72,10 +72,12 @@ export default function ReviewForm() {
       2
     );
 
+    const controller = new AbortController();
+    const timeoutId = window.setTimeout(() => controller.abort(), 8000);
     try {
       const payload: Record<string, string> = {
         _subject: `New Nexora Customer Review — ${rating}★ from ${cleanName} (${cleanSuburb})`,
-        _template: 'table',
+        website_url: websiteUrl,
         Rating: `${rating} / 5 Stars`,
         Customer_Name: cleanName,
         Suburb: cleanSuburb,
@@ -95,9 +97,12 @@ export default function ReviewForm() {
           Accept: 'application/json',
         },
         body: JSON.stringify(payload),
+        signal: controller.signal,
       });
     } catch {
-      // Gracefully confirm if offline or blocked by adblocker
+      // Gracefully confirm if offline or request timed out
+    } finally {
+      window.clearTimeout(timeoutId);
     }
 
     setIsSubmitting(false);
